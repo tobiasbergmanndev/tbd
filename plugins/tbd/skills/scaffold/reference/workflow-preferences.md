@@ -1,6 +1,6 @@
 # How the user works
 
-> **Status:** proven — collected from sessions with the user · **Last updated:** 2026-11-01
+> **Status:** proven — collected from sessions with the user · **Last updated:** 2026-12-12
 
 These apply to every stack. Add to them when the user corrects how a session
 works; note the date and the reason.
@@ -8,6 +8,9 @@ works; note the date and the reason.
 ## Environment
 
 - Windows 11. Claude works through Git Bash and Windows PowerShell 5.1.
+- **A very long Bash command is rejected before it runs**, for example one heredoc
+  script that writes a whole project's files. Write each file with the Write tool and
+  keep shell commands short. (2026-12)
 - Projects live in `C:\Users\Tobi\Documents\<project>`. Some older experiments
   are in `C:\Users\Tobi\Documents\Workspace\`.
 - GitHub account **Toastgeraet**, with SSH remotes (`git@github.com:Toastgeraet/<repo>.git`).
@@ -17,6 +20,10 @@ works; note the date and the reason.
 
 - **Commit only when asked; push only when asked.** "Commit this" means commit, not
   push. After committing, say whether the branch is ahead of its remote.
+- **"Use git from the beginning"** (2026-12, plus-plus-mob-fighter), said while a new
+  project was being set up: run `git init` before the first file and commit each working
+  step without asking again. It covers local commits in that project only; a GitHub
+  repo and pushing still need to be asked for.
 - **Don't run long or heavy build steps as routine.** For Godot: "Stop exporting
   the web build every time. I will tell you when I need a web build. Otherwise I
   will just run it from the editor GUI." (2026-09)

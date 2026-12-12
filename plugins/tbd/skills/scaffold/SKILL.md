@@ -19,6 +19,7 @@ directory, which Claude Code shows when the skill loads; commands call it `$SKIL
 | id | Builds | Status | Start here |
 | --- | --- | --- | --- |
 | `godot` | 2D and UI-heavy games: desktop, web; Android and cloud builds researched | **proven** (desktop, web, headless tests) | [stacks/godot/README.md](stacks/godot/README.md) |
+| `godot-3d-sandbox` | 3D block-building sandbox games (Minecraft-like) in C#: placeable blocks, mobs, a drivable car; Windows desktop | **proven** (run from the project, headless tests); exports and cloud sessions researched | [stacks/godot-3d-sandbox/README.md](stacks/godot-3d-sandbox/README.md) |
 | `expo-android` | Android app with Expo, developed from Claude cloud sessions; EAS builds APKs, OTA updates published from the cloud | **proven** (scaffold, EAS builds, OTA updates); Play Store and iOS researched | [stacks/expo-android/README.md](stacks/expo-android/README.md) |
 
 Statuses (defined in [CONTRIBUTING.md](CONTRIBUTING.md#status-labels)):
