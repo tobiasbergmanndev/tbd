@@ -5,7 +5,7 @@ each one grows as projects teach it something.
 
 | Skill | What it does |
 | --- | --- |
-| `/tbd:scaffold` | Asks what you want to build — Android app, Godot game, both, web project, service — and sets it up from a stack that has already been proven: Godot (desktop, web, headless tests) and Expo Android (EAS builds, OTA updates from cloud sessions). |
+| `/tbd:scaffold` | Asks what you want to build — Android app, Godot game, both, web project, service — and sets it up from a stack that has already been proven: Godot (desktop, web, headless tests), Godot 3D sandbox games in C#, and Expo Android (EAS builds, OTA updates from cloud sessions). |
 | `/tbd:contribute` | Looks back over the current session for anything worth adding to these skills, lets you pick, and opens a pull request here with it. |
 | `/tbd:handoff` | Before the context runs out, writes what the session learned into the project (decisions and their reasons, dead ends, status, commands, preferences), each fact in the one file where it belongs, then has a fresh agent check that the docs are enough to pick up from. |
 
@@ -23,8 +23,9 @@ real project. Status labels say how far each part has been tried — **proven**
 | Project type | Stack | What you get | Status |
 | --- | --- | --- | --- |
 | **2D / UI-heavy game** — simulation, management, trading, menu-driven | [`godot`](plugins/tbd/skills/scaffold/stacks/godot/README.md) | Godot 4, GDScript only, GL Compatibility renderer: main menu and game scenes, theme, controller input, a headless test suite Claude can run without the editor, and a web export served locally. Recipe for procedural pixel planets. | **proven**: desktop, web export, headless tests · **researched**: Android export, cloud/CI builds |
+| **3D sandbox block-builder** — Minecraft-like, build and break, mobs, vehicles | [`godot-3d-sandbox`](plugins/tbd/skills/scaffold/stacks/godot-3d-sandbox/README.md) | Godot 4.8 .NET edition, C# on .NET 11, Forward+ renderer: project setup, a block grid in several sizes, drawing 50,000 blocks, step climbing, a drivable car, and a test scene that plays the real game without a window. Write-up only, no templates. | **proven**: Windows desktop from the project folder, headless tests · **researched**: exports, cloud sessions |
 | **Android app** — UI plus local data, built and shipped from the phone | [`expo-android`](plugins/tbd/skills/scaffold/stacks/expo-android/README.md) | Expo + Expo Router in strict TypeScript, developed from Claude cloud sessions: APKs built on EAS, JS changes pushed to installed phones as OTA updates, tests, lint, web-preview screenshots, GitHub checks. | **proven**: scaffold, EAS builds, OTA updates · **researched**: Play Store, iOS |
-| **App + game combined** | both of the above | Three options, cheapest first: Godot only (app screens in `Control` nodes), separate app and game sharing a backend, or an Expo/native app embedding Godot. The skill asks what forces the choice and recommends one. | **researched** — nothing combined has been built yet |
+| **App + game combined** | an app and a game stack from above | Three options, cheapest first: Godot only (app screens in `Control` nodes), separate app and game sharing a backend, or an Expo/native app embedding Godot. The skill asks what forces the choice and recommends one. | **researched** — nothing combined has been built yet |
 | **Anything else** — web project, backend service, CLI, library, desktop app | none yet | The skill says no stack matches, proposes one with reasons, lets you choose, and offers to record the result as a new stack once it works. | **researched** until a project proves it |
 
 The live index is in

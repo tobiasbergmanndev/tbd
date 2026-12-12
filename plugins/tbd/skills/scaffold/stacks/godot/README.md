@@ -25,9 +25,10 @@ web or to Android, with a headless test suite Claude can run without the editor.
 
 Be careful when:
 
-- **3D** — nothing here has been tried in 3D.
-- **C# / .NET** — untried, and it complicates the web export and cloud builds.
-  Every proven path here is GDScript only.
+- **3D or C# / .NET** — not covered here; every proven path in this stack is 2D and
+  GDScript. A 3D block-building game in C# has its own stack,
+  [`godot-3d-sandbox`](../godot-3d-sandbox/README.md). Its C# setup is a starting
+  point for other C# games too, but C# web exports and cloud builds are still untried.
 
 ## Defaults that worked, and why
 
